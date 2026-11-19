@@ -8,10 +8,10 @@ A preliminary experiment for *Selective CSI Refinement for Bandwidth-Efficient W
 | --- | --- | --- |
 | Complex CSI (phase), needed to simulate what an edge device transmits | Yes, 30 subcarriers x 3 antennas | No, amplitude only |
 | Continuous recordings / timestamps, needed for online refinement | Yes, raw `.dat` files | No, fixed segments |
-| Fall labels | 606 fall / 1,049 non-fall, 5 fall types | Binary only |
+| Fall labels | 606 fall / 1,049 non-fall, 6 fall categories (24 sub-categories) | Binary only; 6,700 sessions (2,770 fall) |
 | Recording IDs for leakage-free splits | Yes, from file names | Not available |
 
-FallDar is the primary dataset. Its main limitation is a single living room, so CSI-Bench is kept as a secondary benchmark for generalisation.
+FallDar is the primary dataset. It covers three indoor scenarios (living room, dining room and balcony), but only three volunteers and one medical dummy, so its test set is small. CSI-Bench is kept as a secondary benchmark for generalisation.
 
 ## What the code does to the data
 
